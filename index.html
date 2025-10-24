@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quick Syntax Checker</title>
+</head>
+<link rel="stylesheet" href="style.css">
+<body>
+    <main class="container">
+        <header>
+            <h1>Quick Syntax Checker</h1>
+            <p>Paste or type your code and get instant feedback</p>
+        </header>
+
+        <form id="checker-form" autocomplete="off" novalidate>
+            <label for="language">Language</label>
+            <select id="language">
+                <option value="javascript">Javascript</option>
+                <option value="python">Python</option>
+                <option value="java">Java</option>
+            </select>
+            <label for="code">Code here</label>
+            <textarea id="code" placeholder="Type or paste your code here..." rows="15">
+                
+            </textarea>
+
+            <div id="hint" class="hint">Supported languages: Javascript, Python, Java</div>
+            <div class="result" id="result" aria-live="polite" role="status">
+                <div class="ok">No syntax errors detected.</div>
+            </div>
+
+            <div class="controls">
+                <button id="clear" type="button">Clear</button>
+                <button id="sample" type="button">Load a Sample</button>
+
+            </div>
+        </form>
+
+        <footer>
+            <small>Designed for workshop students. It's friendly, easy to use and safe.</small>
+        </footer>
+    </main>
+
+    <script src="scripts.js"></script>
+</body>
+</html>
